@@ -1,0 +1,257 @@
+{
+ "stand": "2026-12-12T00:55:07Z",
+ "quellen": "Courtesy of NASA/SDO and the HMI science team; NOAA SWPC; WDC-SILSO, Royal Observatory of Belgium, Brussels",
+ "tage": [
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/16/20261116_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-16T00:00:00Z",
+   "datum": "2026-11-16",
+   "datei": "2026-11-16.jpg",
+   "rz": 111,
+   "gruppen": 7,
+   "flecken": 41
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/17/20261117_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-17T00:00:00Z",
+   "datum": "2026-11-17",
+   "datei": "2026-11-17.jpg",
+   "rz": 145,
+   "gruppen": 9,
+   "flecken": 55
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/18/20261118_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-18T00:00:00Z",
+   "datum": "2026-11-18",
+   "datei": "2026-11-18.jpg",
+   "rz": 161,
+   "gruppen": 9,
+   "flecken": 71
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/19/20261119_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-19T00:00:00Z",
+   "datum": "2026-11-19",
+   "datei": "2026-11-19.jpg",
+   "rz": 124,
+   "gruppen": 8,
+   "flecken": 44
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/20/20261120_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-20T00:00:00Z",
+   "datum": "2026-11-20",
+   "datei": "2026-11-20.jpg",
+   "rz": 62,
+   "gruppen": 5,
+   "flecken": 12
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/21/20261121_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-21T00:00:00Z",
+   "datum": "2026-11-21",
+   "datei": "2026-11-21.jpg",
+   "rz": 39,
+   "gruppen": 3,
+   "flecken": 9
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/22/20261122_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-22T00:00:00Z",
+   "datum": "2026-11-22",
+   "datei": "2026-11-22.jpg",
+   "rz": 35,
+   "gruppen": 3,
+   "flecken": 5
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/23/20261123_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-23T00:00:00Z",
+   "datum": "2026-11-23",
+   "datei": "2026-11-23.jpg",
+   "rz": 23,
+   "gruppen": 2,
+   "flecken": 3
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/24/20261124_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-24T00:00:00Z",
+   "datum": "2026-11-24",
+   "datei": "2026-11-24.jpg",
+   "rz": 36,
+   "gruppen": 3,
+   "flecken": 6
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/25/20261125_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-25T00:00:00Z",
+   "datum": "2026-11-25",
+   "datei": "2026-11-25.jpg",
+   "rz": 33,
+   "gruppen": 3,
+   "flecken": 3
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/26/20261126_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-26T00:00:00Z",
+   "datum": "2026-11-26",
+   "datei": "2026-11-26.jpg",
+   "rz": 22,
+   "gruppen": 2,
+   "flecken": 2
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/27/20261127_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-27T00:00:00Z",
+   "datum": "2026-11-27",
+   "datei": "2026-11-27.jpg",
+   "rz": 41,
+   "gruppen": 3,
+   "flecken": 11
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/28/20261128_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-28T00:00:00Z",
+   "datum": "2026-11-28",
+   "datei": "2026-11-28.jpg",
+   "rz": 48,
+   "gruppen": 3,
+   "flecken": 18
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/29/20261129_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-29T00:00:00Z",
+   "datum": "2026-11-29",
+   "datei": "2026-11-29.jpg",
+   "rz": 52,
+   "gruppen": 3,
+   "flecken": 22
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/11/30/20261130_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-11-30T00:00:00Z",
+   "datum": "2026-11-30",
+   "datei": "2026-11-30.jpg",
+   "rz": 59,
+   "gruppen": 3,
+   "flecken": 29
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/01/20261201_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-01T00:00:00Z",
+   "datum": "2026-12-01",
+   "datei": "2026-12-01.jpg",
+   "rz": 57,
+   "gruppen": 3,
+   "flecken": 27,
+   "eisn": 53
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/02/20261202_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-02T00:00:00Z",
+   "datum": "2026-12-02",
+   "datei": "2026-12-02.jpg",
+   "rz": 80,
+   "gruppen": 5,
+   "flecken": 30,
+   "eisn": 78
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/03/20261203_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-03T00:00:00Z",
+   "datum": "2026-12-03",
+   "datei": "2026-12-03.jpg",
+   "rz": 70,
+   "gruppen": 5,
+   "flecken": 20,
+   "eisn": 76
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/04/20261204_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-04T00:00:00Z",
+   "datum": "2026-12-04",
+   "datei": "2026-12-04.jpg",
+   "rz": 83,
+   "gruppen": 6,
+   "flecken": 23,
+   "eisn": 98
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/05/20261205_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-05T00:00:00Z",
+   "datum": "2026-12-05",
+   "datei": "2026-12-05.jpg",
+   "rz": 72,
+   "gruppen": 5,
+   "flecken": 22,
+   "eisn": 85
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/06/20261206_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-06T00:00:00Z",
+   "datum": "2026-12-06",
+   "datei": "2026-12-06.jpg",
+   "rz": 63,
+   "gruppen": 4,
+   "flecken": 23,
+   "eisn": 76
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/07/20261207_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-07T00:00:00Z",
+   "datum": "2026-12-07",
+   "datei": "2026-12-07.jpg",
+   "rz": 96,
+   "gruppen": 5,
+   "flecken": 46,
+   "eisn": 83
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/08/20261208_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-08T00:00:00Z",
+   "datum": "2026-12-08",
+   "datei": "2026-12-08.jpg",
+   "rz": 86,
+   "gruppen": 5,
+   "flecken": 36,
+   "eisn": 69
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/09/20261209_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-09T00:00:00Z",
+   "datum": "2026-12-09",
+   "datei": "2026-12-09.jpg",
+   "rz": 84,
+   "gruppen": 4,
+   "flecken": 44,
+   "eisn": 45
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/10/20261210_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-10T00:00:00Z",
+   "datum": "2026-12-10",
+   "datei": "2026-12-10.jpg",
+   "rz": 63,
+   "gruppen": 3,
+   "flecken": 33,
+   "eisn": 69
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/11/20261211_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-11T00:00:00Z",
+   "datum": "2026-12-11",
+   "datei": "2026-12-11.jpg",
+   "rz": 66,
+   "gruppen": 4,
+   "flecken": 26,
+   "eisn": 58
+  },
+  {
+   "quelle": "https://sdo.gsfc.nasa.gov/assets/img/browse/2026/12/12/20261212_000000_1024_HMIIF.jpg",
+   "bildzeit": "2026-12-12T00:00:00Z",
+   "datum": "2026-12-12",
+   "datei": "2026-12-12.jpg"
+  }
+ ]
+}
